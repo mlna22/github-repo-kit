@@ -1,0 +1,55 @@
+name: Import V33 source snapshot
+
+on:
+  push:
+    branches: [source-v33]
+    paths: ['.github/workflows/import-v33.yml']
+
+permissions:
+  contents: write
+
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate and extract the existing archive
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path, PurePosixPath
+          from zipfile import ZipFile
+          archive = Path('Mujtaba_Laith_V33_Personal_SEO_Cloudflare_Ready.zip')
+          with ZipFile(archive) as z:
+              assert z.testzip() is None, 'Archive integrity check failed'
+              entries = [x for x in z.infolist() if not x.is_dir()]
+              assert len(entries) == 108, f'Unexpected file count: {len(entries)}'
+              names = {x.filename for x in entries}
+              assert {'index.html', 'en/index.html', 'robots.txt', 'sitemap.xml', '_headers'} <= names
+              for entry in entries:
+                  path = PurePosixPath(entry.filename)
+                  assert not path.is_absolute() and '..' not in path.parts and '\x00' not in entry.filename
+                  assert path.parts[0] not in {'.git', '.github', 'LICENSE', 'README.md', '.gitignore'}
+                  assert not (entry.external_attr >> 16 & 0o170000) == 0o120000, 'Symlink not permitted'
+              z.extractall('.')
+              print(f'Imported {len(entries)} files from the existing V33 archive')
+          readme = Path('README.md')
+          note = '\n\n## Source snapshot / النسخة المصدرية\n\nThis branch contains the extracted V33 archive (108 website files). It is a historical snapshot, not a claim that the live Cloudflare site runs V33. No production deployment is performed by this workflow.\n'
+          if '## Source snapshot / النسخة المصدرية' not in readme.read_text(encoding='utf-8'):
+              with readme.open('a', encoding='utf-8') as f:
+                  f.write(note)
+          PY
+          for file in assets/*.js; do node --check "$file"; done
+      - name: Commit imported source to source-v33 only
+        shell: bash
+        run: |
+          test "$GITHUB_REF_NAME" = "source-v33"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add --all
+          if git diff --cached --quiet; then
+            echo 'No source changes needed.'
+          else
+            git commit -m 'Import validated V33 website source (108 files)'
+            git push origin HEAD:source-v33
+          fi

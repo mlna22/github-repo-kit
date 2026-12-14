@@ -1,0 +1,87 @@
+/* V10 · quieter hardware composition, smooth optical packets, correct cable anchoring */
+.network-showcase.v6-showcase{max-width:1090px!important;margin-inline:auto!important;padding:clamp(16px,2vw,24px)!important;border-radius:23px!important}
+.v6-scene-top{gap:18px!important;margin-bottom:0!important;align-items:flex-start}
+.v6-scene-top h2{font-size:clamp(17px,1.85vw,24px)!important;margin-block:4px!important}
+.v6-scene-top p{font-size:12px!important;max-width:540px}
+.v6-stage{width:100%;max-width:1030px;margin:0 auto;display:grid;grid-template-columns:minmax(96px,.89fr) minmax(285px,2.8fr) minmax(195px,1.84fr) minmax(73px,.65fr);column-gap:clamp(19px,2.7vw,34px);align-items:center;min-height:304px!important;padding:13px 1px 11px!important;overflow:visible}
+.v6-stage:before{inset:5px 0!important;opacity:.33}
+.v6-cables{z-index:1!important;filter:none!important;isolation:auto!important;overflow:visible!important}
+.v6-isps,.v6-firewall-cell,.v6-core-cell,.v6-lan-cell{position:relative;z-index:2}
+.v6-source{min-height:50px;border-radius:10px;padding:7px 8px}
+.v6-isps{gap:12px}.v6-isp-title,.v6-device-kicker,.v6-core-kicker{font-size:9px}
+.v6-firewall-cell{height:285px!important;min-height:285px!important;padding:0!important}
+.v6-device{position:absolute!important;left:50%;top:7px;width:480px!important;max-width:none!important;height:350px!important;margin:0!important;transform-origin:50% 0!important;transform:translateX(-50%) scale(.73) rotateX(var(--tilt-x)) rotateY(var(--tilt-y))!important;will-change:transform}
+.v6-device-kicker{top:4px;left:7px;z-index:11}
+.v6-model-caption{position:absolute;bottom:2px;left:0;right:0;font-size:9px;opacity:.92}
+.v6-core-cell{min-height:145px!important;gap:2px}
+.v6-core-hardware{height:94px!important;max-width:235px!important;animation:none!important}
+.v6-core-top{height:22px;top:12px}.v6-core-front{top:30px;height:52px;gap:2px;padding:4px}
+.v6-core-brand{min-width:23%;font-size:11px!important}.v6-cisco-bars{font-size:9px}
+.v6-core-ports{gap:2px 1px}.switch-jack{height:10px}.switch-jack i{height:2px;margin:2px auto}
+.v6-core-uplink{height:20px;width:12px}.v6-core-caption{font-size:9px}
+.v6-lan-cell{min-height:95px!important;padding:6px 3px;border-radius:11px}.v6-lan-symbol{height:23px}.v6-lan-symbol i{width:13px;height:16px}.v6-lan-symbol i:nth-child(2){height:24px}
+.v6-scene-footer{padding-top:8px!important}.v6-scene-message{font-size:11px!important}.v6-scene-legend{font-size:9px!important}
+/* Fiber-inspired solid line. Pulses use a moving SVG gradient, not square segments or marching dots. */
+.v10-cable-glow{fill:none;stroke-width:8;stroke-linecap:round;opacity:.16;filter:blur(3px)}
+.v10-cable-main{fill:none;stroke-width:2.7;stroke-linecap:round;opacity:.86}
+.v10-cable-core{fill:none;stroke-width:.85;stroke-linecap:round;opacity:.46}
+.v10-wan.v10-cable-glow{stroke:#57e1d4}.v10-wan.v10-cable-main{stroke:#4aa9ae}.v10-wan.v10-cable-core{stroke:#bcfff5}
+.v10-up.v10-cable-glow{stroke:#66c9eb}.v10-up.v10-cable-main{stroke:#5c99bf}.v10-up.v10-cable-core{stroke:#cdf1ff}
+.v10-stream{fill:none;stroke-linecap:round;stroke-linejoin:round;opacity:.98;stroke-width:3.5}
+.v10-stream.halo{stroke-width:9;filter:blur(3.6px);opacity:.22}
+.v10-selected .v10-cable-main{stroke-width:3.8;opacity:1}.v10-selected .v10-cable-glow{opacity:.33}
+.v9-animated-rail,.v9-packet-trail,.v9-packet-halo,.v9-packet-head{display:none!important}
+/* An unobtrusive legend instead of bright packet decoration. */
+.v10-flow-legend{font-size:10px;color:#b7d8e0;letter-spacing:.01em}
+@media(max-width:1080px) and (min-width:781px){
+ .v6-stage{grid-template-columns:minmax(90px,.75fr) minmax(245px,2.7fr) minmax(172px,1.65fr) minmax(62px,.6fr);gap:clamp(13px,1.9vw,25px)}
+ .v6-firewall-cell{height:274px!important;min-height:274px!important}.v6-device{transform:translateX(-50%) scale(.66) rotateX(var(--tilt-x)) rotateY(var(--tilt-y))!important}
+ .v6-core-hardware{max-width:215px!important}
+}
+@media(max-width:780px){
+ .network-showcase.v6-showcase{max-width:540px!important;padding:15px 14px!important}
+ .v6-scene-top{flex-wrap:wrap;gap:12px}.v6-scene-top h2{font-size:18px!important}.v6-scene-top p{font-size:11px!important}
+ .v6-stage{grid-template-columns:minmax(0,1fr)!important;row-gap:10px!important;min-height:0!important;padding:15px 0!important}
+ .v6-isps{grid-template-columns:1fr 1fr;width:min(100%,305px);gap:8px;padding:0 5px}
+ .v6-source{min-height:46px}.v6-firewall-cell{height:270px!important;min-height:270px!important;width:min(100%,390px)}
+ .v6-device{width:470px!important;top:2px!important;transform:translateX(-50%) scale(.68) rotateX(var(--tilt-x)) rotateY(var(--tilt-y))!important}
+ .v6-model-caption{bottom:3px}.v6-core-cell{width:min(100%,300px);min-height:119px!important}.v6-core-hardware{max-width:270px!important;height:88px!important}
+ .v6-core-top{top:7px}.v6-core-front{top:25px;height:53px}.v6-lan-cell{min-height:76px!important;width:min(100%,160px)}
+ .v6-stage:before{inset:0 14%!important}.v6-cables{z-index:1!important}.v6-source-end{top:100%;right:50%}
+ .v6-scene-footer{gap:7px}.v6-scene-legend{font-size:9px}
+}
+@media(max-width:430px){
+ .v6-stage{row-gap:2px!important}.v6-firewall-cell{height:249px!important;min-height:249px!important}
+ .v6-device{width:460px!important;top:2px!important;transform:translateX(-50%) scale(.58) rotateX(var(--tilt-x)) rotateY(var(--tilt-y))!important}
+ .v6-model-caption{bottom:1px;font-size:8px}.v6-core-cell{min-height:113px!important}
+ .v6-isps{width:min(100%,285px)}.v6-source{padding:7px 6px}.v6-stage:before{opacity:.20}
+}
+@media(prefers-reduced-motion:reduce){.v10-stream{transition:none!important}}
+/* Polished, unmistakable motion control after retiring the V9 packet stylesheet. */
+.v9-scene-actions{display:flex;gap:9px;justify-content:flex-end;align-items:center;flex-wrap:wrap}
+.v9-motion-control{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:9px 12px;border:1px solid #4b8e99;border-radius:10px;color:#e5fcfa;background:#1c5261;font:700 12px/1.3 inherit;cursor:pointer;transition:background .18s ease,border-color .18s ease}
+.v9-motion-control:hover{background:#206979;border-color:#7adace}.v9-motion-control:focus-visible{outline:3px solid #c4fff8;outline-offset:3px}
+.v9-motion-bulb{height:8px;width:8px;background:#69efdf;box-shadow:0 0 12px #4cddc8;border-radius:50%;flex:none}
+.v9-motion-control.is-paused .v9-motion-bulb{background:#9cb6c0;box-shadow:none}
+.v9-reduced-note{font-size:11px;color:#d0e4eb;padding:5px 0}.v9-reduced-note[hidden]{display:none}
+/* Two-row topology on phones instead of four oversized stacked panels. */
+@media(max-width:600px){
+ .v6-stage{width:min(100%,410px)!important;display:grid!important;grid-template-columns:minmax(88px,.8fr) minmax(0,1.8fr)!important;grid-template-rows:208px 105px 65px!important;grid-template-areas:'isps firewall' 'core core' 'lan lan';gap:8px 13px!important;padding:8px 1px 5px!important;align-items:center!important}
+ .v6-isps{grid-area:isps!important;grid-template-columns:1fr!important;gap:9px!important;width:100%!important;padding:0!important;justify-items:stretch!important;margin:0!important}
+ .v6-isp-title,.v6-link-type{grid-column:1!important;font-size:8px!important;text-align:center!important}
+ .v6-source{width:100%!important;min-height:45px!important;padding:6px!important;gap:4px!important}.v6-source strong{font-size:10px}.v6-source-icon{font-size:14px}.v6-source small{font-size:9px}
+ .v6-source-end{right:-1px!important;left:auto!important;top:50%!important}
+ .v6-firewall-cell{grid-area:firewall!important;width:100%!important;height:205px!important;min-height:205px!important;margin:0!important;padding:0!important}
+ .v6-device{width:470px!important;left:50%!important;top:8px!important;transform:translateX(-50%) scale(.45) rotateX(var(--tilt-x)) rotateY(var(--tilt-y))!important}
+ .v6-device-kicker{top:0!important;left:0!important;font-size:8px!important}
+ .v6-model-caption{font-size:8px!important;bottom:0!important}
+ .v6-core-cell{grid-area:core!important;width:100%!important;max-width:290px!important;min-height:100px!important;margin:0 auto!important}
+ .v6-core-hardware{max-width:265px!important;height:77px!important}
+ .v6-core-front{height:45px!important;top:23px!important}.v6-core-top{top:8px!important;height:20px!important}.v6-core-uplink{height:18px}
+ .v6-core-kicker{font-size:8px!important}.v6-core-caption{font-size:8px!important}
+ .v6-lan-cell{grid-area:lan!important;max-width:122px!important;width:100%!important;min-height:57px!important;max-height:57px!important;margin:0 auto!important;padding:2px!important;gap:2px!important}
+ .v6-lan-symbol{height:18px!important}.v6-lan-symbol i{height:13px!important;width:12px!important}.v6-lan-symbol i:nth-child(2){height:18px!important}.v6-lan-cell small{font-size:9px!important}.v6-lan-cell strong{font-size:11px!important}
+ .v6-lan-end{left:50%!important;top:0!important}
+ .v6-scene-top{gap:8px!important}.v6-scene-top h2{font-size:17px!important}.v6-scene-top p{font-size:10px!important}
+ .v9-scene-actions{justify-content:flex-start!important;gap:7px}.v9-motion-control,.v6-explode-button{font-size:10px!important;padding:8px!important;min-height:34px!important}
+}

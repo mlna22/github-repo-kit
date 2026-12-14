@@ -1,0 +1,79 @@
+/* V7 — calming blue + sea-glass palette, carefully layered after all original theme styles. */
+:root{
+  --navy:#123247;--navy2:#15465b;--navy3:#1a5369;
+  --teal:#098f88;--mint:#31ccbe;--mint-soft:#e4f7f4;
+  --ink:#173247;--body:#466273;--muted:#607c8d;--paper:#f5f9fb;
+  --line:#dce9ee;--shadow:0 19px 48px rgba(18,60,79,.07);
+  --v6-red:#3ad7c8;--v6-blue:#75c3ed;--v6-ice:#b8eefa;
+}
+html{color-scheme:light}body{background:#fff;color:#173247}::selection{background:#b6efe8;color:#173247}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #0c9e98;outline-offset:3px}
+.site-header{background:rgba(252,254,255,.97)!important;border-color:#dfe9ee!important}
+.brand-mark{background:#173a50!important;color:#fff!important}.brand-mark span{color:#57ddcf!important}
+.brand-caption small{color:#688494!important}
+.main-nav a{color:#496879!important}.main-nav a:hover,.main-nav a.is-current{color:#067e79!important}
+.main-nav a:after{background:#0ba397!important}.lang-switch{color:#175665!important;border-color:#cbdfe4!important;background:#eff8fa!important}.lang-switch:hover{background:#e0f3f4!important}
+.header-cta{background:#098d85!important}.header-cta:hover{background:#08786f!important}
+.hero{background:linear-gradient(135deg,#102b40 0%,#10364b 52%,#0e4c58 100%)!important;color:#fff!important}
+.hero:before{background:radial-gradient(ellipse at 85% 60%,rgba(21,180,165,.19),transparent 60%),radial-gradient(ellipse at 5% 4%,rgba(116,189,220,.09),transparent 65%)}
+.hero-noise{background-image:linear-gradient(90deg,rgba(174,236,229,.024) 1px,transparent 1px),linear-gradient(rgba(174,236,229,.024) 1px,transparent 1px)}
+.hero .hero-kicker{color:#86ebdf!important}.live-dot{background:#32e5c9!important;box-shadow:0 0 0 5px rgba(50,229,201,.12),0 0 15px #39dccc55!important}
+.hero .hero-underline{background:linear-gradient(90deg,transparent,#45d8cf,transparent)!important}
+.hero .hero-intro{color:#d6e7ef!important}.hero .hero-role{color:#f6fbff!important}
+.btn-primary{background:#0b9890!important;border-color:#0b9890!important;box-shadow:0 10px 26px rgba(9,119,112,.15)!important}.btn-primary:hover{background:#087e7a!important}
+.btn-outline-light{color:#f4fdff;border-color:#6b93a3!important}.btn-outline-light:hover{background:#ffffff20!important}
+.hero-tags span{background:#ffffff0a!important;color:#c9eaf0!important;border-color:#ffffff2a!important}
+/* Scene: readable marine colors; red remains only in the Fortinet wordmark on the appliance. */
+.network-showcase.v6-showcase{background:radial-gradient(ellipse at 65% 80%,#164454 0,#112d40 49%,#0e2538 100%)!important;border-color:#4f7d8b!important;box-shadow:0 30px 72px rgba(3,23,40,.25)!important}
+.v6-scene-top h2{color:#f5fdff!important}.v6-scene-top p{color:#c8e1e9!important}.v6-eyebrow{color:#72e9d6!important}
+.v6-explode-button{background:#0b817f!important;border-color:#4fcabe!important;color:#fff!important}.v6-explode-button:hover{background:#0ca199!important}.v6-explode-button[aria-pressed=true]{background:#1d6571!important;border-color:#9ee5e7!important}
+.v6-stage:before{background:linear-gradient(0deg,transparent 95%,rgba(125,192,202,.075) 96%),linear-gradient(90deg,transparent 95%,rgba(125,192,202,.075) 96%)}
+.v6-source{background:#1b4155!important;border-color:#518496!important;color:#f7ffff!important}.v6-source small{color:#c8e6ed!important}.v6-source-icon{color:#7be9df!important}.v6-source-end{background:#69eed9!important}.v6-source:hover,.v6-source.is-selected{border-color:#6df4dc!important;box-shadow:0 0 20px #4bcabb44!important}
+.v6-device-kicker{color:#86e5dc!important}.v6-device-light{background:#2dd0c6!important;opacity:.28!important}.v6-layer:not(.v6-face):hover{filter:drop-shadow(0 0 11px #59dccfaa)!important}
+.v6-device.is-exploded .v6-lid:hover,.v6-device.is-exploded .v6-board:hover,.v6-device.is-exploded .v6-cool:hover{filter:drop-shadow(0 0 11px #46dbd4)!important}
+.v6-core-kicker{color:#98d5f1!important}.v6-core-caption,.v6-model-caption{color:#cee3e9!important}.v6-lan-cell{background:#1c4559!important;border-color:#6196a9!important;color:#fff!important}.v6-lan-cell small{color:#d5eaf0!important}.v6-lan-symbol i{border-color:#7ad1f2!important}.v6-lan-cell:hover,.v6-lan-cell.is-selected{border-color:#6aebd7!important;box-shadow:0 0 18px #57cddd55!important}
+.v6-scene-footer{border-color:#457586!important;color:#dbeef4!important}.v6-scene-legend{color:#b8d6de!important}.v6-message-signal{background:#3bf6d4!important;box-shadow:0 0 0 5px #51e7d52a!important}
+/* Permanent, unmistakable directional traffic visualization on every actual SVG cable. */
+.v6-cables{z-index:6!important;overflow:visible;isolation:isolate;filter:drop-shadow(0 0 2px #9bedf655)}
+.v7-cable-aura{fill:none;stroke-width:13;stroke-linecap:round;opacity:.22;filter:blur(5px)}
+.v6-cable-base{fill:none;stroke-width:5.2!important;stroke-linecap:round;opacity:.98!important;filter:drop-shadow(0 0 3px currentColor)}
+.v6-cable-shimmer{stroke-width:2.8!important;stroke-dasharray:5 15!important;stroke-linecap:round;opacity:1!important;animation:v7-fiber-dash 1.4s linear infinite!important}
+.v7-cable-flow{fill:none;stroke-width:3.1;stroke-linecap:round;stroke-dasharray:12 30;opacity:1;animation:v7-fiber-traffic 2.0s linear infinite;filter:drop-shadow(0 0 6px currentColor)}
+.v7-cable-wan,.v6-cable-wan{stroke:#48d9c5!important;color:#48d9c5}.v7-cable-uplink,.v6-cable-uplink{stroke:#75c9f5!important;color:#75c9f5}
+.v7-cable-aura.v7-cable-wan{stroke:#38dcc4!important}.v7-cable-aura.v7-cable-uplink{stroke:#4bb7f6!important}
+.v7-cable-flow.v7-cable-wan{stroke:#ccfff1!important}.v7-cable-flow.v7-cable-uplink{stroke:#e5f7ff!important}
+.v6-cable-shimmer.v6-cable-wan{stroke:#e3fff7!important}.v6-cable-shimmer.v6-cable-uplink{stroke:#e7f6ff!important}
+.v7-flow-halo{opacity:.55;filter:url(#v6-glow);pointer-events:none}.v7-flow-dot{stroke:#fff;stroke-width:1.4;filter:url(#v6-glow);pointer-events:none}
+.v7-halo-wan{fill:#55f1d7}.v7-halo-up{fill:#87d7fc}.v7-dot-wan{fill:#fbfffe}.v7-dot-up{fill:#fbffff}.v7-reverse{fill:#afdef5}
+.v6-cable-selected{stroke-width:4!important;filter:url(#v6-glow)!important}
+@keyframes v7-fiber-dash{to{stroke-dashoffset:-120}}@keyframes v7-fiber-traffic{to{stroke-dashoffset:-168}}
+/* Rest of the experience: high contrast, calm, no black/red scheme. */
+.section.about-section{background:linear-gradient(155deg,#f4f9fa 0%,#fff 95%)!important;color:#173247!important}
+.section.about-section h2,.section.about-section h3{color:#13384b!important}
+.section.skills-section,.section.library-section{background:#f4f8fa!important;color:#173247!important}
+.section.work-section{background:#fff!important;color:#173247!important}
+.section.lab-section{background:#edf5f8!important;color:#173247!important}
+.section.contact-section{background:#fff!important;color:#173247!important}
+.section .kicker{color:#098f88!important}
+.section-heading h2,.about-content h2,.lab-intro h2{color:#173649!important}
+.section-heading>p:not(.kicker),.about-content>p:not(.kicker),.lab-intro>p:not(.kicker){color:#496879!important}
+.lab-intro h2,.lab-intro .kicker,.lab-item h3{color:#173649!important}.lab-intro>p:not(.kicker){color:#496879!important}
+.lab-item{background:#fff!important;border:1px solid #d8e6eb!important;box-shadow:0 12px 32px #183a4b0a!important}
+.lab-item p{color:#496879!important}.lab-item .mini-tools{color:#0e7b79!important}.lab-index{color:#0e817e!important}
+.education-strip{border-color:#bbd6df!important}.education-strip h3,.education-strip p,.education-strip strong{color:#173649!important}.education-strip span{color:#2b5e72!important}
+.section.skills-section .skill-card,.section.work-section .case-card,.section.library-section .pdf-card{background:#fff!important;border-color:#dbe8ec!important;box-shadow:0 12px 34px #17364b10!important}
+.skill-card h3,.case-card h3,.pdf-card h3{color:#173649!important}.skill-card p,.case-card p,.pdf-card p,.section-heading>p:not(.kicker){color:#476677!important}
+.case-expand .case-story p,.skill-expand .detail-row p{color:#3a5868!important}
+.case-status{display:none!important}
+/* Compact, honest personal identity card replaces the previous diagnostic steps in About. */
+.v7-profile{background:#fff;border:1px solid #d6e8eb;border-radius:22px;padding:clamp(22px,2.7vw,37px);box-shadow:0 25px 56px rgba(19,63,82,.085);align-self:center;color:#173649;position:relative;overflow:hidden}
+.v7-profile:before{content:'';position:absolute;inset-inline-start:0;top:0;width:5px;height:100%;background:linear-gradient(#3dd7c6,#72a8d2)}
+.v7-profile-eyebrow{color:#0f8b86;font-size:12px;font-weight:750;letter-spacing:.05em;margin-bottom:7px}
+.v7-profile h3{font-size:clamp(20px,2vw,28px);color:#173649;font-weight:800;margin-bottom:20px}
+.v7-profile dl{display:grid;gap:0;margin:0}
+.v7-profile dl>div{padding:15px 0;border-top:1px solid #e2ecef;display:grid;grid-template-columns:minmax(90px,.42fr) 1fr;gap:18px;align-items:baseline}
+.v7-profile dt{color:#657e8e;font-size:12px;font-weight:700}
+.v7-profile dd{color:#163649;font-size:clamp(13px,1.1vw,15px);font-weight:760;margin:0;overflow-wrap:anywhere}
+.v7-about .about-content>p:not(.kicker){max-width:750px;line-height:2.05}
+@media(max-width:700px){.v7-profile{width:100%}.v7-profile dl>div{gap:10px}.v6-cable-base{stroke-width:6!important}.v7-cable-aura{stroke-width:15}.v6-cable-shimmer{stroke-width:3.4!important}}
+@media(prefers-reduced-motion:reduce){.v6-cable-shimmer,.v7-cable-flow{animation:none!important}.v7-flow-halo,.v7-flow-dot{display:none!important}}

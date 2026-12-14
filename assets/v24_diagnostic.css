@@ -1,0 +1,111 @@
+/* V24 / Diagnostic Lens + Incident Timeline. Only the work section. */
+.work-section.diagnostic-section{background:linear-gradient(180deg,#f8fcfd 0%,#f0f7f8 100%)!important;color:#153344!important;overflow:hidden}
+.diagnostic-section .diag-section-heading{max-width:850px}
+.diagnostic-section .diag-section-heading .kicker{color:#078f91!important}
+.diagnostic-section .diag-layout{display:grid;grid-template-columns:minmax(0,1.62fr) minmax(285px,.72fr);gap:clamp(17px,2.25vw,28px);align-items:start}
+.diagnostic-section .diag-stage{min-width:0;position:relative;isolation:isolate;border-radius:29px;padding:clamp(20px,2.4vw,30px);background:linear-gradient(154deg,#09273c 0%,#0c3047 49%,#092134 100%);border:1px solid rgba(74,166,185,.26);box-shadow:0 25px 55px rgba(6,36,49,.14);color:#ebfcff}
+.diagnostic-section .diag-stage::before{content:"";position:absolute;inset:0;border-radius:29px;background:radial-gradient(circle at 62% 37%,rgba(57,201,195,.10),transparent 48%);pointer-events:none}
+.diagnostic-section .diag-stage-top{display:flex;justify-content:space-between;gap:15px;align-items:start;position:relative;z-index:1}
+.diagnostic-section .diag-kicker{font-family:Manrope,Arial,sans-serif;font-size:10px;letter-spacing:.19em;font-weight:800;color:#78e4e0;display:block;line-height:1.7}
+.diagnostic-section .diag-stage-category{font-size:12px;font-weight:650;color:#b2d6de;display:block;margin-top:6px}
+.diagnostic-section .diag-case-index{font-family:Manrope,Arial,sans-serif;font-size:13px;letter-spacing:.13em;font-weight:800;color:#aeece9;border:1px solid rgba(126,226,221,.2);padding:9px 12px;border-radius:999px;background:rgba(4,36,51,.4);white-space:nowrap}
+.diagnostic-section #diag-case-title{font-size:clamp(25px,2.2vw,34px);line-height:1.4;margin:16px 0 6px;max-width:830px;position:relative;z-index:1;font-weight:800;color:#f6ffff}
+.diagnostic-section .diag-case-intro{font-size:14px;line-height:1.85;color:#b9dae1;max-width:730px;margin:0 0 16px;position:relative;z-index:1}
+.diagnostic-section .diag-scene{position:relative;border-radius:23px;min-height:365px;border:1px solid rgba(100,200,216,.18);background:radial-gradient(circle at 50% 50%,rgba(38,128,147,.25),rgba(6,24,40,.42) 43%,rgba(4,22,36,.9) 100%);overflow:hidden;isolation:isolate}
+.diagnostic-section .diag-scene::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(112,214,212,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(112,214,212,.055) 1px,transparent 1px);background-size:30px 30px;opacity:.44;pointer-events:none}
+.diagnostic-section .diag-circuit{position:absolute;inset:0;width:100%;height:100%;overflow:hidden;pointer-events:none}
+.diagnostic-section .diag-orbit-ring{fill:none;stroke:rgba(102,201,213,.14);stroke-width:1.4;stroke-dasharray:6 13;animation:diagLoop 19s linear infinite}
+.diagnostic-section .diag-circuit-arm{stroke:rgba(90,184,195,.23);fill:none;stroke-width:2;transition:stroke .3s ease,stroke-width .3s ease,filter .3s ease}
+.diagnostic-section .diag-scene[data-step="0"] .diag-arm-0,.diagnostic-section .diag-scene[data-step="1"] .diag-arm-1,.diagnostic-section .diag-scene[data-step="2"] .diag-arm-2,.diagnostic-section .diag-scene[data-step="3"] .diag-arm-3{stroke:#72e8dd;stroke-width:3.5;filter:drop-shadow(0 0 6px rgba(120,238,232,.45))}
+.diagnostic-section .diag-circuit-current{fill:#a0fff2;filter:drop-shadow(0 0 6px rgba(146,253,241,.75))}
+.diagnostic-section .diag-circuit-current.current-small{fill:#86aef3;opacity:.65}
+.diagnostic-section .diag-lens{position:absolute;z-index:1;left:50%;top:50%;transform:translate(-50%,-50%);width:151px;height:151px;border-radius:50%;border:1px solid rgba(125,229,223,.35);background:radial-gradient(circle at 45% 42%,#17495c,#082538 70%);display:grid;place-items:center;box-shadow:inset 0 0 0 10px rgba(15,64,82,.44),0 0 55px rgba(60,190,202,.14),0 0 0 23px rgba(92,209,214,.035)}
+.diagnostic-section .diag-lens::before,.diagnostic-section .diag-lens::after{content:"";position:absolute;inset:-14px;border:1px dashed rgba(105,225,221,.24);border-radius:50%;animation:diagRotate 27s linear infinite}
+.diagnostic-section .diag-lens::after{inset:-25px;border-style:solid;border-color:rgba(117,226,222,.07);animation-duration:37s;animation-direction:reverse}
+.diagnostic-section .diag-lens-scanner{position:absolute;inset:8px;border-radius:50%;background:conic-gradient(from 24deg,transparent 0 295deg,rgba(89,240,224,.21) 336deg,rgba(128,253,240,.64) 359deg,transparent 360deg);animation:diagRotate 6.5s linear infinite}
+.diagnostic-section .diag-lens-mid{position:relative;z-index:1;text-align:center;display:grid;gap:4px;justify-items:center}
+.diagnostic-section .diag-lens-number{font:800 35px/1 Manrope,Arial,sans-serif;color:#efffff;letter-spacing:.06em}
+.diagnostic-section .diag-lens-word{font:800 9px/1.4 Manrope,Arial,sans-serif;letter-spacing:.21em;color:#7ae5e3}
+.diagnostic-section .diag-lens-pin{position:absolute;width:5px;height:5px;border-radius:50%;background:#95f9e8;top:15%;left:50%;box-shadow:0 0 15px rgba(149,249,232,.8)}
+.diagnostic-section .diag-node{position:absolute;z-index:2;width:clamp(148px,27%,211px);min-height:75px;padding:11px 13px;border:1px solid rgba(121,197,214,.20);border-radius:15px;background:linear-gradient(180deg,rgba(12,42,60,.91),rgba(7,31,48,.93));color:#d8f3f8;text-align:start;box-shadow:0 13px 27px rgba(0,16,28,.12);cursor:pointer;transition:transform .25s ease,border-color .25s ease,background .25s ease,box-shadow .25s ease}
+.diagnostic-section .diag-node:hover,.diagnostic-section .diag-node:focus-visible{transform:translateY(-2px);border-color:rgba(118,234,226,.66);outline:none;box-shadow:0 0 0 3px rgba(89,228,218,.12),0 14px 24px rgba(0,16,28,.2)}
+.diagnostic-section .diag-node.is-current{border-color:rgba(126,242,231,.8);background:linear-gradient(180deg,#124c60,#0a3447);box-shadow:0 0 0 3px rgba(79,221,209,.11),0 13px 30px rgba(3,28,42,.28)}
+.diagnostic-section .diag-node-code{display:block;color:#74d6d8;font:700 10px/1.7 Manrope,Arial,sans-serif;letter-spacing:.045em;margin-bottom:6px}
+.diagnostic-section .diag-node strong{font-size:12px;line-height:1.6;color:#efffff;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;font-weight:750}
+.diagnostic-section .diag-node-0{top:8%;left:3%}.diagnostic-section .diag-node-1{top:8%;right:3%}.diagnostic-section .diag-node-2{right:3%;bottom:10%}.diagnostic-section .diag-node-3{left:3%;bottom:10%}
+.diagnostic-section .diag-scene-fineprint{position:absolute;bottom:6px;left:50%;transform:translateX(-50%);color:#82acbb;letter-spacing:.2em;font:700 9px/1.4 Manrope,Arial,sans-serif}
+.diagnostic-section .diag-readout{min-height:172px;position:relative;z-index:1;background:linear-gradient(130deg,rgba(19,65,84,.65),rgba(8,42,59,.72));border:1px solid rgba(121,211,218,.17);border-radius:18px;padding:18px 21px;margin-top:15px}
+.diagnostic-section .diag-readout-label{display:flex;gap:10px;align-items:center;color:#9df4ed;font-size:12px;font-weight:800}
+.diagnostic-section .diag-signal-glyph{display:inline-block;width:8px;height:8px;border-radius:50%;background:#91eadf;box-shadow:0 0 0 6px rgba(87,216,201,.1);animation:diagPulse 3.3s ease infinite}
+.diagnostic-section #diag-step-text{color:#e2f6f9;font-size:14px;line-height:1.95;margin:10px 0 12px;max-width:720px;min-height:51px}
+.diagnostic-section .diag-readout-footer{display:flex;justify-content:space-between;gap:14px;align-items:center}
+.diagnostic-section .diag-evidence-tag{font-size:11px;color:#c0e9ec;border:1px solid rgba(138,223,230,.18);padding:6px 11px;border-radius:30px;background:rgba(27,87,104,.22)}
+.diagnostic-section .diag-readout-controls{display:flex;gap:7px;direction:ltr}
+.diagnostic-section .diag-readout-controls button{cursor:pointer;width:38px;height:36px;border-radius:11px;background:rgba(37,114,137,.3);border:1px solid rgba(129,230,224,.20);color:#e7fffc;font-size:21px;line-height:1}
+.diagnostic-section .diag-readout-controls button:hover:not(:disabled),.diagnostic-section .diag-readout-controls button:focus-visible{background:#126c76;outline:2px solid rgba(132,238,223,.28)}
+.diagnostic-section .diag-readout-controls button:disabled{opacity:.35;cursor:default}
+.diagnostic-section .diag-stage-bottom{display:flex;justify-content:space-between;gap:15px;align-items:center;min-height:29px;margin-top:16px;position:relative;z-index:1}
+.diagnostic-section .diag-stage-progress{display:flex;gap:6px;max-width:300px;width:100%;height:4px}
+.diagnostic-section .diag-stage-progress span{flex:1;border-radius:999px;background:rgba(94,170,180,.28);transition:background .25s}
+.diagnostic-section .diag-stage-progress span.is-active{background:linear-gradient(90deg,#31b5b1,#a0eddf)}
+.diagnostic-section .diag-guide{cursor:pointer;border:none;border-bottom:1px dashed rgba(162,244,232,.32);background:transparent;color:#9cece6;font-size:12px;font-weight:750;padding:8px 2px}
+.diagnostic-section .diag-guide:hover,.diagnostic-section .diag-guide:focus-visible{color:white}
+.diagnostic-section .diag-cases{min-width:0;background:rgba(255,255,255,.82);border:1px solid #d8e8eb;border-radius:28px;padding:clamp(18px,2.2vw,26px);box-shadow:0 16px 35px rgba(8,47,67,.05)}
+.diagnostic-section .diag-small-label{display:block;font-family:Manrope,Arial,sans-serif;letter-spacing:.17em;font-size:10px;color:#118f91;font-weight:800;margin-bottom:10px}
+.diagnostic-section .diag-side-header h3{color:#163f50;font-size:clamp(21px,1.8vw,27px);line-height:1.5;margin:0 0 6px;font-weight:800}
+.diagnostic-section .diag-side-header p{font-size:12px;line-height:1.85;color:#5c7e8c;margin:0 0 19px}
+.diagnostic-section .diag-case-list{display:grid!important;grid-template-columns:1fr!important;gap:9px!important;max-height:min(800px,72vh);overflow-y:auto;padding:2px 4px 4px;scrollbar-color:#9bcbd0 transparent}
+.diagnostic-section .diag-case-choice{min-width:0;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:11px;align-items:start;width:100%;text-align:start;background:#f4fafb;border:1px solid #dcebf0;border-radius:17px;padding:15px 12px;color:#173c4a;cursor:pointer;transition:background .2s,border-color .2s,transform .2s,box-shadow .2s;scroll-margin-top:100px}
+.diagnostic-section .diag-case-choice:hover,.diagnostic-section .diag-case-choice:focus-visible{transform:translateY(-1px);border-color:#83cdd0;outline:none;box-shadow:0 10px 22px rgba(13,76,92,.06)}
+.diagnostic-section .diag-case-choice.is-active{background:linear-gradient(155deg,#0c4c60,#0b374e);color:#f4ffff;border-color:#338c95;box-shadow:0 13px 25px rgba(7,59,77,.18)}
+.diagnostic-section .diag-choice-no{font:800 12px/1.5 Manrope,Arial,sans-serif;color:#1ba5a4;padding-top:3px}
+.diagnostic-section .diag-case-choice.is-active .diag-choice-no{color:#84eadf}
+.diagnostic-section .diag-choice-body{min-width:0;display:grid;gap:5px}
+.diagnostic-section .diag-choice-cat{color:#3e7c89;font-size:10px;line-height:1.5;font-weight:750}
+.diagnostic-section .diag-case-choice.is-active .diag-choice-cat{color:#9cdfdc}
+.diagnostic-section .diag-choice-body strong{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;font-size:13px;line-height:1.7;color:inherit;font-weight:800}
+.diagnostic-section .diag-choice-lead{font-size:11px;line-height:1.7;color:#648392;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+.diagnostic-section .diag-case-choice.is-active .diag-choice-lead{color:#b8dbe2}
+.diagnostic-section .diag-choice-arrow{font-size:13px;line-height:1;color:#0e8a8e;transform:translateY(2px)}
+.diagnostic-section .diag-case-choice.is-active .diag-choice-arrow{color:#93e8e0}
+.diagnostic-section .diag-more{margin:18px 0 0;text-align:center}
+.diagnostic-section .diag-more .btn{width:100%;background:linear-gradient(120deg,#0c8a8e,#0ba7a2)!important;color:#fff!important;border:1px solid rgba(10,140,146,.35);border-radius:13px;min-height:45px;font-weight:750;box-shadow:none}
+@keyframes diagRotate{from{transform:rotate(0)}to{transform:rotate(360deg)}}
+@keyframes diagLoop{from{stroke-dashoffset:0}to{stroke-dashoffset:-150}}
+@keyframes diagPulse{0%,100%{opacity:.65;transform:scale(.84)}50%{opacity:1;transform:scale(1.12)}}
+@media (max-width:1080px){.diagnostic-section .diag-layout{grid-template-columns:1fr}.diagnostic-section .diag-case-list{grid-template-columns:repeat(3,minmax(0,1fr))!important;max-height:none;overflow:visible}.diagnostic-section .diag-stage{order:1}.diagnostic-section .diag-cases{order:2}.diagnostic-section .diag-case-choice{grid-template-columns:1fr;gap:4px}.diagnostic-section .diag-choice-arrow{display:none}}
+@media (max-width:690px){
+ .diagnostic-section .diag-stage{border-radius:23px;padding:17px 15px}
+ .diagnostic-section #diag-case-title{font-size:24px;line-height:1.43}
+ .diagnostic-section .diag-case-intro{font-size:12px}
+ .diagnostic-section .diag-scene{min-height:340px}
+ .diagnostic-section .diag-lens{width:102px;height:102px;box-shadow:inset 0 0 0 8px rgba(15,64,82,.44),0 0 38px rgba(60,190,202,.1),0 0 0 11px rgba(92,209,214,.035)}
+ .diagnostic-section .diag-lens::before{inset:-8px}.diagnostic-section .diag-lens::after{inset:-14px}
+ .diagnostic-section .diag-lens-number{font-size:26px}.diagnostic-section .diag-lens-word{font-size:7px;letter-spacing:.10em}
+ .diagnostic-section .diag-node{width:32%;padding:9px;min-height:76px;border-radius:13px}
+ .diagnostic-section .diag-node-0{left:2.5%;top:8%}.diagnostic-section .diag-node-1{right:2.5%;top:8%}.diagnostic-section .diag-node-2{right:2.5%;bottom:8%}.diagnostic-section .diag-node-3{left:2.5%;bottom:8%}
+ .diagnostic-section .diag-node-code{font-size:8px}.diagnostic-section .diag-node strong{font-size:10px;line-height:1.6}
+ .diagnostic-section .diag-readout{padding:15px;min-height:160px}
+ .diagnostic-section #diag-step-text{font-size:12.5px}
+ .diagnostic-section .diag-case-list{grid-template-columns:1fr!important}
+ .diagnostic-section .diag-case-choice{grid-template-columns:auto 1fr auto;gap:11px}
+ .diagnostic-section .diag-choice-arrow{display:block}
+}
+@media (max-width:360px){.diagnostic-section .diag-node{width:34%;padding:7px}.diagnostic-section .diag-node strong{font-size:9px}.diagnostic-section .diag-lens{width:88px;height:88px}.diagnostic-section .diag-stage-top{gap:8px}.diagnostic-section .diag-case-index{padding:8px;font-size:10px}}
+@media (prefers-reduced-motion:reduce){
+ .diagnostic-section .diag-circuit-current,.diagnostic-section .diag-lens-scanner{display:none!important}
+ .diagnostic-section .diag-lens::before,.diagnostic-section .diag-lens::after,.diagnostic-section .diag-orbit-ring,.diagnostic-section .diag-signal-glyph{animation:none!important}
+ .diagnostic-section .diag-node,.diagnostic-section .diag-case-choice,.diagnostic-section .diag-circuit-arm,.diagnostic-section .diag-stage-progress span{transition:none!important}
+}
+/* Mirror the investigation circuit for Arabic reading order: right to left. */
+html[dir=rtl] .diagnostic-section .diag-circuit{transform:scaleX(-1)}
+html[dir=rtl] .diagnostic-section .diag-node-0{left:auto;right:3%}
+html[dir=rtl] .diagnostic-section .diag-node-1{right:auto;left:3%}
+html[dir=rtl] .diagnostic-section .diag-node-2{right:auto;left:3%}
+html[dir=rtl] .diagnostic-section .diag-node-3{left:auto;right:3%}
+@media(max-width:690px){
+ html[dir=rtl] .diagnostic-section .diag-node-0{right:2.5%}
+ html[dir=rtl] .diagnostic-section .diag-node-1{left:2.5%}
+ html[dir=rtl] .diagnostic-section .diag-node-2{left:2.5%}
+ html[dir=rtl] .diagnostic-section .diag-node-3{right:2.5%}
+}

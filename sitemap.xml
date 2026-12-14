@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://mujtaba-it.pages.dev/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mujtaba-it.pages.dev/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mujtaba-it.pages.dev/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mujtaba-it.pages.dev/"/>
+  </url>
+  <url>
+    <loc>https://mujtaba-it.pages.dev/en/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mujtaba-it.pages.dev/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mujtaba-it.pages.dev/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mujtaba-it.pages.dev/"/>
+  </url>
+  <url>
+    <loc>https://mujtaba-it.pages.dev/pdf/fortigate.pdf</loc>
+  </url>
+  <url>
+    <loc>https://mujtaba-it.pages.dev/pdf/monitoring.pdf</loc>
+  </url>
+  <url>
+    <loc>https://mujtaba-it.pages.dev/pdf/radius.pdf</loc>
+  </url>
+  <url>
+    <loc>https://mujtaba-it.pages.dev/pdf/windows.pdf</loc>
+  </url>
+  <url>
+    <loc>https://mujtaba-it.pages.dev/pdf/protocols.pdf</loc>
+  </url>
+  <url>
+    <loc>https://mujtaba-it.pages.dev/pdf/cisco.pdf</loc>
+  </url>
+  <url>
+    <loc>https://mujtaba-it.pages.dev/pdf/controllers.pdf</loc>
+  </url>
+  <url>
+    <loc>https://mujtaba-it.pages.dev/pdf/corestack.pdf</loc>
+  </url>
+  <url>
+    <loc>https://mujtaba-it.pages.dev/pdf/cctv.pdf</loc>
+  </url>
+</urlset>

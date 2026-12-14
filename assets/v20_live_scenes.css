@@ -1,0 +1,53 @@
+/* V20: all six scenes are continuously animated inline vector DOM, not image assets. */
+.experience-stage .xp-art{isolation:isolate}
+.experience-stage .xp-live-svg{display:block;width:100%;height:100%;max-height:100%;overflow:visible;shape-rendering:geometricPrecision;transform:translateZ(0)}
+.experience-stage .xp-live-scene{align-items:stretch;justify-content:stretch}
+.experience-stage .xp-live-environment{pointer-events:none}
+.experience-stage .xp-live-part{cursor:pointer;outline:none;transition:opacity .28s ease,filter .28s ease}
+.experience-stage .xp-live-part:hover,.experience-stage .xp-live-part.is-focused{filter:drop-shadow(0 0 10px rgba(111,244,235,.5))}
+.experience-stage .xp-live-part:focus-visible{filter:drop-shadow(0 0 12px rgba(120,246,232,.8))}
+.experience-stage .xp-live-led{animation:xp-live-ledpulse 2.1s ease-in-out infinite;transform-origin:center center}
+.experience-stage .xp-live-halo{transform-origin:503px 271px;animation:xp-live-halo 14s ease-in-out infinite}
+.experience-stage .xp-live-scanner{animation:xp-live-scanner 3.8s ease-in-out infinite;transform-origin:center}
+.experience-stage .xp-live-monitor-trace{stroke-dasharray:26 14;animation:xp-live-wave 5s linear infinite}
+.experience-stage .xp-live-videoline{stroke-dasharray:45 7;animation:xp-live-wave 4.5s linear infinite}
+.experience-stage .xp-live-camera-lens{animation:xp-live-ledpulse 2.8s ease-in-out infinite;transform-origin:center}
+.experience-stage .xp-live-paper{animation:xp-live-print 5.6s ease-in-out infinite;transform-origin:center}
+.experience-stage .xp-live-cursor{animation:xp-live-pointer 5.4s ease-in-out infinite;transform-origin:center}
+.experience-stage .xp-live-ripple{transform-origin:838px 279px;animation:xp-live-ripple 2.6s ease-out infinite}
+.experience-stage .xp-live-sensor{stroke-dasharray:110;animation:xp-live-sensor 4.8s ease-in-out infinite}
+.experience-stage .xp-live-vm-stack{transform-origin:center;animation:xp-live-float 7.5s ease-in-out infinite}
+.experience-stage .xp-live-fiber{pointer-events:none}
+.experience-stage .xp-live-toolbar{position:absolute;z-index:8;top:15px;inset-inline-end:15px;display:flex;gap:8px;align-items:center;direction:rtl}
+.experience-stage .xp-live-mode{font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:.11em;display:inline-flex;gap:9px;align-items:center;line-height:1;color:#aaf5ed;padding:10px 13px;border-radius:999px;border:1px solid rgba(132,233,232,.19);background:rgba(9,31,47,.7);backdrop-filter:blur(10px)}
+.experience-stage .xp-live-mode::before{content:'';display:inline-block;width:7px;height:7px;border-radius:50%;background:#76f2e2;box-shadow:0 0 0 4px rgba(113,239,219,.1);animation:xp-live-ledpulse 2.5s infinite}
+.experience-stage .xp-live-toggle{border:1px solid rgba(140,219,225,.24);background:rgba(8,38,56,.84);color:#e9fffc;border-radius:999px;min-height:36px;padding:7px 13px;font-size:12px;font-weight:750;cursor:pointer}
+.experience-stage .xp-live-toggle:hover,.experience-stage .xp-live-toggle:focus-visible{background:rgba(21,90,109,.92);outline:2px solid rgba(111,239,218,.3);outline-offset:2px}
+.experience-stage .xp-art.xp-motion-paused .xp-live-svg *{animation-play-state:paused!important}
+.experience-stage .xp-art.xp-motion-paused .xp-live-mode::before{animation-play-state:paused!important;opacity:.4}
+.experience-stage .xp-live-scene:not(.is-active) .xp-live-svg *{animation-play-state:paused!important}
+@keyframes xp-live-ledpulse{0%,100%{opacity:.35;transform:scale(.86)}40%{opacity:1;transform:scale(1.12)}65%{opacity:.55;transform:scale(.95)}}
+@keyframes xp-live-halo{0%,100%{opacity:.08;transform:scale(.98)}50%{opacity:.2;transform:scale(1.03)}}
+@keyframes xp-live-scanner{0%,100%{opacity:.07;transform:translateY(-48px)}50%{opacity:.8;transform:translateY(105px)}}
+@keyframes xp-live-wave{to{stroke-dashoffset:-240}}
+@keyframes xp-live-print{0%,17%,100%{transform:translateY(8px);opacity:.7}40%,68%{transform:translateY(-29px);opacity:1}}
+@keyframes xp-live-pointer{0%,100%{transform:translate(-24px,-8px);opacity:.5}40%,70%{transform:translate(27px,8px);opacity:1}}
+@keyframes xp-live-ripple{0%{opacity:1;transform:scale(.7)}85%,100%{opacity:0;transform:scale(1.8)}}
+@keyframes xp-live-sensor{0%,100%{stroke-dashoffset:110}48%,78%{stroke-dashoffset:0}}
+@keyframes xp-live-float{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+@media(max-width:580px){.experience-stage .xp-art{height:305px}.experience-stage .xp-live-toolbar{top:9px;inset-inline-end:9px}.experience-stage .xp-live-mode{font-size:8px;padding:8px 10px}.experience-stage .xp-live-toggle{font-size:11px;min-height:32px;padding:5px 9px}.experience-stage .xp-art-footer{bottom:9px}}
+@media(prefers-reduced-motion:reduce){
+.experience-stage .xp-live-svg *{animation:none!important}
+.experience-stage .xp-live-mode::before{animation:none!important}
+.experience-stage .xp-art.xp-motion-override .xp-live-svg .xp-live-led{animation:xp-live-ledpulse 2.1s ease-in-out infinite!important}
+.experience-stage .xp-art.xp-motion-override .xp-live-svg .xp-live-halo{animation:xp-live-halo 14s ease-in-out infinite!important}
+.experience-stage .xp-art.xp-motion-override .xp-live-svg .xp-live-scanner{animation:xp-live-scanner 3.8s ease-in-out infinite!important}
+.experience-stage .xp-art.xp-motion-override .xp-live-svg .xp-live-monitor-trace,.experience-stage .xp-art.xp-motion-override .xp-live-svg .xp-live-videoline{animation:xp-live-wave 5s linear infinite!important}
+.experience-stage .xp-art.xp-motion-override .xp-live-svg .xp-live-paper{animation:xp-live-print 5.6s ease-in-out infinite!important}
+.experience-stage .xp-art.xp-motion-override .xp-live-svg .xp-live-cursor{animation:xp-live-pointer 5.4s ease-in-out infinite!important}
+.experience-stage .xp-art.xp-motion-override .xp-live-svg .xp-live-ripple{animation:xp-live-ripple 2.6s ease-out infinite!important}
+.experience-stage .xp-art.xp-motion-override .xp-live-svg .xp-live-sensor{animation:xp-live-sensor 4.8s ease-in-out infinite!important}
+.experience-stage .xp-art.xp-motion-override .xp-live-svg .xp-live-vm-stack{animation:xp-live-float 7.5s ease-in-out infinite!important}
+.experience-stage .xp-art.xp-motion-override .xp-live-mode::before{animation:xp-live-ledpulse 2.5s infinite!important}
+.experience-stage .xp-art.xp-motion-paused .xp-live-svg *{animation-play-state:paused!important}
+}

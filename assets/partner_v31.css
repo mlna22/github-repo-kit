@@ -1,0 +1,75 @@
+/* V31 — HeartSync: a holographic woven heart driven by two converging signals. */
+.art-shell.heartsync-shell{position:relative;isolation:isolate;aspect-ratio:1.3/1;max-height:590px;overflow:hidden;border-radius:30px;background:radial-gradient(ellipse 62% 64% at 49% 48%,rgba(192,117,134,.045),transparent 72%)}
+.art-shell.heartsync-shell::before{width:85%;background:radial-gradient(circle,rgba(233,159,149,.12),transparent 69%)}
+.art-shell.heartsync-shell::after{inset:9% 2%;transform:rotate(-8deg) scale(.87);opacity:.5;border-color:rgba(238,185,158,.06)}
+.heartsync-shell .heart-trigger{display:block;position:absolute;inset:0;z-index:2;height:100%;width:100%;appearance:none;outline-offset:-8px;}
+.heartsync-shell .heart-trigger::before{display:none}
+.heartsync-shell .heart-trigger:focus-visible{outline:2px solid #ffdbb5;border-radius:24px;outline-offset:-3px}
+.heart-canvas{display:block;width:100%;height:100%;pointer-events:none}
+.signal-signature{position:absolute;top:5%;inset-inline-start:4%;font:650 10px/1.6 ui-monospace,SFMono-Regular,Consolas,monospace;letter-spacing:.2em;color:rgba(244,214,189,.65);z-index:3;pointer-events:none}
+.signal-signature::before{content:"";display:inline-block;width:6px;height:6px;background:#e6bb9c;border-radius:50%;box-shadow:0 0 8px rgba(238,196,147,.55);margin-inline-end:9px;vertical-align:middle;animation:signalAlive 3.8s ease-in-out infinite}
+.signal-description{position:absolute;inset-inline:10%;bottom:17%;z-index:3;text-align:center;pointer-events:none;color:#edd8c9;font-size:.79rem;letter-spacing:.01em;opacity:.86;transition:opacity .45s ease,transform .45s ease}
+.heartsync-shell.is-revealed .signal-description{opacity:0;transform:translateY(8px)}
+.heartsync-shell .message-reveal{z-index:4;bottom:4%;inset-inline:12%;padding:.82rem 1.1rem 1rem;text-align:center;background:linear-gradient(110deg,transparent,rgba(229,177,156,.085),transparent);border-radius:18px;opacity:0;transform:translateY(16px) scale(.985);pointer-events:none;transition:opacity .65s ease,transform .65s cubic-bezier(.16,.8,.24,1)}
+.heartsync-shell .message-reveal::before{content:"";position:absolute;top:0;left:17%;width:66%;height:1px;background:linear-gradient(90deg,transparent,rgba(248,211,177,.58),transparent)}
+.heartsync-shell .message-reveal strong{display:block;font-weight:600;font-size:clamp(.95rem,1.3vw,1.15rem);line-height:1.7;color:#fff2e5}
+.heartsync-shell .message-reveal small{margin-top:.3rem;letter-spacing:.16em;opacity:.82}
+.heartsync-shell.is-revealed .message-reveal{opacity:1;transform:translateY(0) scale(1)}
+.heartsync-shell.is-revealed .message-reveal:focus{outline:none}
+@keyframes signalAlive{0%,100%{opacity:.42;box-shadow:0 0 6px rgba(238,196,147,.2)}50%{opacity:1;box-shadow:0 0 11px rgba(238,196,147,.8)}}
+@media(max-width:860px){.art-shell.heartsync-shell{aspect-ratio:1.25/1;margin:0 auto;max-height:none}.signal-description{bottom:18%;font-size:.72rem}.heartsync-shell .message-reveal{bottom:4%;inset-inline:5%}}
+@media(max-width:440px){.art-shell.heartsync-shell{aspect-ratio:1.05/1;margin:.35rem auto 0}.signal-signature{font-size:8px;top:3%}.signal-description{bottom:17%;font-size:.72rem}.heartsync-shell .message-reveal{bottom:0;inset-inline:0;padding:.72rem .55rem .8rem}.heartsync-shell .message-reveal strong{font-size:.88rem}}
+@media(prefers-reduced-motion:reduce){.signal-signature::before{animation:none!important}.heartsync-shell .message-reveal,.signal-description{transition:none!important}}
+
+.heart-fallback{position:absolute;inset:0;display:grid;place-items:center;font-size:clamp(130px,20vw,230px);font-weight:200;line-height:1;color:rgba(239,197,161,.54);text-shadow:0 0 40px rgba(239,197,161,.15);pointer-events:none}
+.heartsync-shell.canvas-ready .heart-fallback{display:none}
+
+
+/* V31.1 — restored short letter: visible only after touching HeartSync. */
+.heartsync-shell .heartsync-note{
+ position:absolute;z-index:5;top:9%;inset-inline-end:5%;
+ width:min(245px,42%);padding:15px 17px 17px;
+ border:1px solid rgba(242,202,165,.35);border-radius:17px;
+ background:linear-gradient(145deg,rgba(41,36,51,.96),rgba(19,24,41,.96));
+ box-shadow:0 16px 42px rgba(7,10,25,.38),0 0 22px rgba(234,176,150,.07);
+ backdrop-filter:blur(14px);
+ text-align:start;opacity:0;visibility:hidden;
+ transform:translate3d(0,11px,0) scale(.96);
+ pointer-events:none;
+ transition:opacity .54s ease,transform .62s cubic-bezier(.2,.85,.26,1),visibility 0s linear .62s;
+}
+.heartsync-shell .heartsync-note::after{
+ content:"";position:absolute;bottom:-7px;inset-inline-end:24px;
+ width:12px;height:12px;background:#222337;
+ border-inline-end:1px solid rgba(242,202,165,.35);border-bottom:1px solid rgba(242,202,165,.35);
+ transform:rotate(45deg);
+}
+.heartsync-note .note-kicker{
+ display:block;font-size:.73rem;letter-spacing:.08em;color:#f0d0ac;font-weight:700;margin-bottom:.5rem;
+}
+.heartsync-note p{
+ margin:0;color:#fff1e2;font-size:clamp(.85rem,1.04vw,.99rem);
+ font-weight:550;line-height:1.85;
+}
+.heartsync-shell.is-revealed .heartsync-note{
+ opacity:1;visibility:visible;transform:translate3d(0,0,0) scale(1);
+ transition-delay:0s;
+}
+.heartsync-shell.note-echo .heartsync-note{
+ animation:noteGlow .8s ease-out both;
+}
+@keyframes noteGlow{0%{filter:brightness(1)}30%{filter:brightness(1.24)}100%{filter:brightness(1)}}
+@media(max-width:860px){
+ .heartsync-shell .heartsync-note{top:8%;inset-inline-end:4%;width:min(220px,47%);padding:12px 14px}
+ .heartsync-note p{font-size:.84rem}
+}
+@media(max-width:440px){
+ .heartsync-shell .heartsync-note{top:2%;inset-inline-end:3%;width:min(206px,62%);padding:10px 12px;border-radius:14px}
+ .heartsync-note .note-kicker{font-size:.66rem;margin-bottom:.2rem}
+ .heartsync-note p{font-size:.78rem;line-height:1.6}
+ .heartsync-shell.is-revealed .signal-signature{opacity:.18}
+}
+@media(prefers-reduced-motion:reduce){
+ .heartsync-shell .heartsync-note{transition:none!important}
+ .heartsync-shell.note-echo .heartsync-note{animation:none!important}
+}

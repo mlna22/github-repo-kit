@@ -1,0 +1,58 @@
+/* V19 extends the approved V18 Capability Theater without replacing its visual scenes. */
+.experience-stage .xp-main{min-height:440px}
+.experience-stage .xp-copy{gap:13px}
+.experience-stage .xp-copy .xp-description,
+.experience-stage .xp-copy .xp-work{max-width:550px}
+.experience-stage .xp-copy .xp-work{color:#f1fbfc}
+.experience-stage .xp-scope-line{
+ color:#8dd9dd;font-size:11.5px;line-height:1.85;
+ padding:9px 13px;border:1px solid rgba(112,226,220,.16);
+ border-radius:11px;background:rgba(20,122,130,.1);
+ width:100%;max-width:560px;
+}
+.experience-stage .xp-depth{position:relative;margin-top:15px;padding:19px;border:1px solid rgba(142,225,231,.16);border-radius:22px;background:linear-gradient(155deg,rgba(5,25,42,.72),rgba(10,47,63,.83));box-shadow:inset 0 1px 0 rgba(255,255,255,.025)}
+.experience-stage .xp-depth-heading{display:flex;align-items:end;justify-content:space-between;gap:18px;margin-bottom:14px}
+.experience-stage .xp-depth-overline{color:#7bdbdc;letter-spacing:.17em;text-transform:uppercase;font:700 10px/1.4 'JetBrains Mono',monospace}
+.experience-stage .xp-depth-heading h4{font-size:21px;line-height:1.45;margin:5px 0 0;color:#f0ffff}
+.experience-stage .xp-depth-heading p{color:#9fc7ce;margin:0;font-size:12px;line-height:1.8}
+.experience-stage .xp-depth-tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-bottom:12px}
+.experience-stage .xp-depth-tab{min-width:0;min-height:69px;display:flex;align-items:center;gap:11px;text-align:start;cursor:pointer;background:rgba(17,53,73,.65);border:1px solid rgba(116,198,211,.16);border-radius:13px;color:#c9e7ea;padding:11px 13px;font-size:12.5px;font-weight:750;line-height:1.6;transition:background .2s,border-color .2s,transform .2s}
+.experience-stage .xp-depth-tab:hover{border-color:rgba(93,219,217,.44);background:rgba(21,82,96,.7);transform:translateY(-1px)}
+.experience-stage .xp-depth-tab[aria-pressed=true]{background:linear-gradient(135deg,rgba(19,122,125,.6),rgba(13,78,94,.66));border-color:rgba(100,229,221,.58);color:#fff}
+.experience-stage .xp-depth-tab:focus-visible,.experience-stage .xp-detail-case:focus-visible{outline:3px solid #80f4e9;outline-offset:2px}
+.experience-stage .xp-depth-count{flex:none;display:grid;place-items:center;width:31px;height:31px;border-radius:9px;background:rgba(10,31,49,.62);border:1px solid rgba(112,189,208,.16);color:#85dce4;font:750 11px/1 'JetBrains Mono',monospace}
+.experience-stage .xp-depth-tab[aria-pressed=true] .xp-depth-count{color:#0d4251;background:#b5f4ed;border-color:#b5f4ed}
+.experience-stage .xp-depth-detail{display:grid;grid-template-columns:minmax(0,1.18fr) minmax(0,.82fr);gap:14px;min-height:185px}
+.experience-stage .xp-depth-primary,.experience-stage .xp-depth-evidence{border:1px solid rgba(121,208,224,.13);border-radius:14px;padding:19px 20px;background:rgba(7,28,44,.62);min-width:0}
+.experience-stage .xp-depth-label{display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap;margin-bottom:12px}
+.experience-stage .xp-depth-label strong,.experience-stage .xp-depth-evidence>strong{color:#8be7e8;font-size:12px;font-weight:800}
+.experience-stage #xp-detail-type{display:inline-flex;align-items:center;gap:6px;color:#bbf5ea;background:rgba(21,135,122,.14);border:1px solid rgba(81,225,205,.17);padding:4px 10px;border-radius:99px;font-size:10px;font-weight:800}
+.experience-stage #xp-detail-type.xp-lab-mode{color:#d6e7ff;border-color:rgba(133,181,255,.2);background:rgba(57,95,172,.16)}
+.experience-stage #xp-detail-type::before{content:"";width:5px;height:5px;border-radius:50%;background:currentColor}
+.experience-stage .xp-depth-primary h5{font-size:clamp(17px,1.35vw,20px);line-height:1.5;color:#f4feff;margin:0 0 7px}
+.experience-stage .xp-depth-primary p,.experience-stage .xp-depth-evidence p{font-size:13px;line-height:1.9;color:#c5e3e8;margin:0}
+.experience-stage .xp-depth-evidence p{margin-top:8px}
+.experience-stage .xp-detail-tools{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.experience-stage .xp-detail-tools span{border:1px solid rgba(113,197,207,.18);border-radius:7px;background:rgba(24,66,85,.64);color:#d4f7f8;padding:4px 8px;font:650 10px/1.5 'JetBrains Mono',Arial,sans-serif;direction:ltr;unicode-bidi:isolate}
+.experience-stage .xp-detail-case{display:inline-flex;align-items:center;gap:7px;justify-content:center;min-height:39px;margin-top:14px;border:1px solid rgba(90,220,214,.34);border-radius:10px;background:rgba(16,139,135,.18);color:#aefcf1;padding:8px 13px;font-size:12px;font-weight:800;cursor:pointer}
+.experience-stage .xp-detail-case:hover{background:rgba(28,150,147,.34);color:#fff}
+.experience-stage .xp-detail-case[hidden]{display:none}
+@media (max-width:1070px){
+ .experience-stage .xp-depth-tabs{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .experience-stage .xp-depth-detail{grid-template-columns:minmax(0,1fr) minmax(0,.9fr)}
+}
+@media (max-width:760px){
+ .experience-stage .xp-depth{padding:13px;margin-top:9px;border-radius:16px}
+ .experience-stage .xp-depth-detail{grid-template-columns:1fr;gap:8px}
+ .experience-stage .xp-depth-primary,.experience-stage .xp-depth-evidence{padding:15px}
+ .experience-stage .xp-depth-heading{align-items:start;flex-direction:column;gap:2px}
+ .experience-stage .xp-depth-heading h4{font-size:18px}
+ .experience-stage .xp-depth-tab{min-height:58px;padding:9px;font-size:11.5px;gap:7px}
+ .experience-stage .xp-depth-count{width:26px;height:26px;font-size:10px}
+ .experience-stage .xp-scope-line{font-size:11px}
+}
+@media(max-width:370px){
+ .experience-stage .xp-depth-tabs{grid-template-columns:1fr}
+ .experience-stage .xp-depth-tab{min-height:46px}
+}
+@media(prefers-reduced-motion:reduce){.experience-stage .xp-depth-tab{transition:none!important}}

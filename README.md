@@ -54,3 +54,8 @@ The guides are for learning and revision; configuration details may differ by fi
 - Website: https://mujtaba-it.pages.dev
 
 Corrections and suggestions are welcome through Issues and Pull Requests. / التصحيحات والاقتراحات مرحّب بها عبر Issues و Pull Requests.
+
+
+## Source snapshot / النسخة المصدرية
+
+This branch contains the extracted V33 archive (108 website files). It is a historical snapshot, not a claim that the live Cloudflare site runs V33. No production deployment is performed by this workflow.

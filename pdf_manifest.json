@@ -1,0 +1,83 @@
+[
+  {
+    "id": "fortigate",
+    "title": "أساسيات FortiGate للمقابلات",
+    "en": "FortiGate Interview Essentials",
+    "summary": "مفاهيم Firewall Policy وNAT وRouting وSD-WAN وVPN وأهم خطوات التشخيص.",
+    "en_summary": "Firewall policies, NAT, routing, SD-WAN, VPN and practical troubleshooting.",
+    "limit": 7,
+    "pages": 6
+  },
+  {
+    "id": "monitoring",
+    "title": "ما هي Monitoring؟ تطبيق عملي عبر PRTG",
+    "en": "Monitoring and PRTG Essentials",
+    "summary": "فهم المراقبة وProbes وSensors والتنبيهات والتحقيق في الأعطال.",
+    "en_summary": "Monitoring concepts, probes, sensors, alerts and incident triage.",
+    "limit": 5,
+    "pages": 4
+  },
+  {
+    "id": "radius",
+    "title": "RADIUS و802.1X ومتى أستخدم PacketFence؟",
+    "en": "RADIUS, 802.1X and PacketFence",
+    "summary": "المصادقة والهوية وNAC وVLAN ودور الشهادات ومتى يكفي NPS.",
+    "en_summary": "Network authentication, NAC, VLAN assignment, certificates and NPS vs PacketFence.",
+    "limit": 5,
+    "pages": 4
+  },
+  {
+    "id": "windows",
+    "title": "Windows Server: AD وDNS وDHCP وDFS وRouting",
+    "en": "Windows Server Infrastructure Features",
+    "summary": "دليل مبسط لخدمات Windows Server والترابط بينها وأساسيات التشخيص.",
+    "en_summary": "AD DS, DNS, DHCP, DFS Namespace, permissions and routing fundamentals.",
+    "limit": 6,
+    "pages": 6
+  },
+  {
+    "id": "protocols",
+    "title": "أساسيات البروتوكولات في الشبكات",
+    "en": "Network Protocols Field Guide",
+    "summary": "TCP وUDP وSMB وSSH وTelnet وDNS وDHCP وSNMP وغيرها مع منافذ مهمة.",
+    "en_summary": "TCP/UDP, SMB, SSH, Telnet, DNS, DHCP, SNMP and interview-ready port reference.",
+    "limit": 5,
+    "pages": 5
+  },
+  {
+    "id": "cisco",
+    "title": "أساسيات Cisco Switch وأوامر المقابلات",
+    "en": "Cisco Switching Essentials and Commands",
+    "summary": "VLAN وTrunk وSTP وLACP وفحص المنافذ وأوامر IOS الأساسية.",
+    "en_summary": "Cisco IOS basics, VLANs, trunks, STP, LACP and operational commands.",
+    "limit": 7,
+    "pages": 7
+  },
+  {
+    "id": "controllers",
+    "title": "ما هو Wi-Fi Controller؟ UniFi وD-Link",
+    "en": "Wi-Fi Controllers: UniFi and D-Link",
+    "summary": "وظيفة Controller والـAdoption وإدارة SSID وVLAN وتشخيص ظهور نقاط الوصول.",
+    "en_summary": "Controller roles, AP adoption, SSIDs, VLANs and wireless troubleshooting.",
+    "limit": 4,
+    "pages": 4
+  },
+  {
+    "id": "corestack",
+    "title": "Core Switch وStack في 3 صفحات",
+    "en": "Core Switch and Stacking",
+    "summary": "دور Core Switch والفرق بين Stack وLACP وما الذي يجب فحصه.",
+    "en_summary": "Core switching roles, stacking concepts and practical checks.",
+    "limit": 3,
+    "pages": 3
+  },
+  {
+    "id": "cctv",
+    "title": "DVR وNVR وONVIF واكتشاف الكاميرات",
+    "en": "DVR, NVR, ONVIF and Camera Discovery",
+    "summary": "مقارنة أجهزة التسجيل واستكشاف IP Cameras عبر SADP وConfigTool وتشخيص الأعطال.",
+    "en_summary": "Video recording systems, ONVIF, SADP, Dahua ConfigTool and camera troubleshooting.",
+    "limit": 5,
+    "pages": 5
+  }
+]

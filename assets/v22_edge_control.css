@@ -1,0 +1,69 @@
+/* V22. Isolated refinement for the Site Systems scene; other five domains untouched. */
+.experience-stage.xp-edge-mode .xp-main{grid-template-columns:minmax(0,1.55fr) minmax(270px,.62fr);gap:clamp(14px,2.3vw,28px)}
+.experience-stage.xp-edge-mode .xp-art{height:clamp(355px,36vw,505px);background:radial-gradient(ellipse at 49% 55%, #154257 0%,#0a293d 53%,#061b2c 100%)}
+.experience-stage.xp-edge-mode .xp-art::after{display:none}
+.experience-stage.xp-edge-mode .xp-copy{padding:16px 8px 16px 0;gap:13px}
+.experience-stage.xp-edge-mode #xp-work-label,.experience-stage.xp-edge-mode #xp-work,.experience-stage.xp-edge-mode #xp-scope-line,.experience-stage.xp-edge-mode .xp-rule{display:none}
+.experience-stage.xp-edge-mode .xp-copy h3{font-size:clamp(22px,2.15vw,33px)}
+.experience-stage.xp-edge-mode .xp-description{font-size:clamp(14px,1.15vw,16px);color:#d0e8ed;line-height:1.95}
+.experience-stage.xp-edge-mode #xp-depth:not(.edge-details-open){display:none}
+.experience-stage.xp-edge-mode #xp-depth.edge-details-open{margin-top:18px}
+.experience-stage .xp-edge-more{display:none;cursor:pointer;min-height:44px;border-radius:12px;color:#d6fbf4;background:rgba(88,212,214,.07);border:1px solid rgba(126,215,218,.24);padding:10px 16px;font-weight:750;transition:background .2s ease}
+.experience-stage.xp-edge-mode .xp-edge-more{display:inline-flex;align-items:center;gap:9px}
+.experience-stage .xp-edge-more:hover,.experience-stage .xp-edge-more:focus-visible{background:rgba(104,225,224,.17);outline:2px solid rgba(140,239,226,.32);outline-offset:2px}
+.experience-stage .edge-control-stage{position:absolute;inset:0;isolation:isolate;overflow:hidden;display:block}
+.experience-stage .edge-control-stage::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 42% 40%,rgba(49,208,193,.07),transparent 32%);pointer-events:none;z-index:0}
+.experience-stage .edge-canvases{position:absolute;inset:0;z-index:1}
+.experience-stage .edge-svg{display:block;width:100%;height:100%;max-height:100%;shape-rendering:geometricPrecision}
+.experience-stage .edge-svg-mobile{display:none}
+.experience-stage .edge-floor{pointer-events:none}
+.experience-stage .edge-route{transition:opacity .55s ease,filter .55s ease;opacity:.18;pointer-events:none}
+.experience-stage .edge-route .edge-grain-field{filter:drop-shadow(0 0 1.9px rgba(190,247,231,.14))}
+.experience-stage .edge-control-stage[data-edge-scenario=video] .edge-route-video,.experience-stage .edge-control-stage[data-edge-scenario=access] .edge-route-access,.experience-stage .edge-control-stage[data-edge-scenario=iot] .edge-route-iot{opacity:1;filter:drop-shadow(0 0 3px rgba(117,237,222,.2))}
+.experience-stage .edge-device{cursor:pointer;outline:none;transform-box:fill-box;transform-origin:center center;transition:filter .3s ease,opacity .3s ease}
+.experience-stage .edge-device:focus-visible{filter:drop-shadow(0 0 14px rgba(133,239,228,.88))}
+.experience-stage .edge-device:hover{filter:drop-shadow(0 0 10px rgba(121,230,220,.42))}
+.experience-stage .edge-device.edge-selected{filter:drop-shadow(0 0 8px rgba(121,232,213,.38))}
+.experience-stage .edge-control-stage[data-edge-scenario=video] .edge-device:not([data-edge-route=video]),.experience-stage .edge-control-stage[data-edge-scenario=access] .edge-device:not([data-edge-route=access]),.experience-stage .edge-control-stage[data-edge-scenario=iot] .edge-device:not([data-edge-route=iot]){opacity:.74}
+.experience-stage .edge-device .edge-hit{pointer-events:all}
+.experience-stage .edge-led{transform-origin:center;transform-box:fill-box;animation:edgeBlink 2.7s ease-in-out infinite}
+.experience-stage .edge-lens{transform-origin:center;transform-box:fill-box;animation:edgeBlink 4s ease-in-out infinite}
+.experience-stage .edge-header{position:absolute;top:16px;left:18px;display:flex;align-items:center;gap:9px;font:700 10px/1.4 'JetBrains Mono',monospace;letter-spacing:.14em;color:#8de8df;z-index:3;pointer-events:none;opacity:.9}
+.experience-stage .edge-live-pulse{display:inline-block;width:7px;height:7px;border-radius:50%;background:#8af0d4;box-shadow:0 0 0 5px rgba(110,232,215,.10);animation:edgeBlink 2.2s infinite}
+.experience-stage .edge-journey-note{position:absolute;z-index:4;top:17px;right:20px;display:grid;gap:4px;text-align:right;pointer-events:none;max-width:60%;line-height:1.5}
+.experience-stage .edge-journey-note strong{color:#e9fffa;font-size:clamp(11px,1.1vw,14px);font-weight:800}
+.experience-stage .edge-journey-note span{color:#91d8d9;font-size:clamp(9px,.86vw,12px)}
+.experience-stage .edge-mode-switch{position:absolute;z-index:4;bottom:56px;left:50%;transform:translateX(-50%);width:max-content;max-width:96%;display:flex;align-items:center;gap:4px;border-radius:999px;padding:5px;background:rgba(5,28,43,.88);border:1px solid rgba(148,235,228,.17);box-shadow:0 14px 30px rgba(0,16,28,.33);backdrop-filter:blur(12px)}
+.experience-stage .edge-mode{border:1px solid transparent;border-radius:999px;background:transparent;color:#a5d8dd;padding:8px 13px;min-height:35px;font-size:12px;line-height:1.4;font-weight:700;cursor:pointer;transition:color .18s ease,background .18s ease}
+.experience-stage .edge-mode[aria-pressed=true]{background:linear-gradient(120deg,rgba(47,190,184,.35),rgba(23,137,171,.32));border-color:rgba(119,241,221,.26);color:#fff}
+.experience-stage .edge-mode:hover,.experience-stage .edge-mode:focus-visible{color:#fff;outline:2px solid rgba(136,234,220,.34);outline-offset:1px}
+.experience-stage .xp-scene[data-xp-scene="4"] .xp-art-footer{pointer-events:none}
+@keyframes edgeBlink{0%,100%{opacity:.36;transform:scale(.89)}45%{opacity:1;transform:scale(1.16)}}
+@media (max-width:1020px){
+ .experience-stage.xp-edge-mode .xp-main{grid-template-columns:minmax(0,1fr)}
+ .experience-stage.xp-edge-mode .xp-art{height:clamp(355px,60vw,500px)}
+ .experience-stage.xp-edge-mode .xp-copy{padding:8px 12px 18px}
+}
+@media (max-width:580px){
+ .experience-stage.xp-edge-mode .xp-art{height:385px}
+ .experience-stage .edge-svg-desktop{display:none}
+ .experience-stage .edge-svg-mobile{display:block}
+ .experience-stage .edge-header{top:12px;left:10px;font-size:8px;letter-spacing:.07em}
+ .experience-stage .edge-journey-note{top:12px;right:12px;max-width:58%}
+ .experience-stage .edge-journey-note strong{font-size:10px}
+ .experience-stage .edge-journey-note span{font-size:8px}
+ .experience-stage .edge-mode-switch{bottom:56px;padding:4px;gap:1px}
+ .experience-stage .edge-mode{font-size:10.5px;padding:8px 9px;min-height:33px}
+ .experience-stage.xp-edge-mode .xp-description{font-size:13.5px}
+}
+@media (prefers-reduced-motion:reduce){
+ .experience-stage .edge-led,.experience-stage .edge-lens,.experience-stage .edge-live-pulse{animation:none!important;opacity:1}
+ .experience-stage .edge-route,.experience-stage .edge-device{transition:none!important}
+ .experience-stage .edge-control-stage .edge-grain-field{display:none}
+}
+/* Remove duplicate status/footer chrome from this one focused scene. */
+.experience-stage.xp-edge-mode .xp-live-toolbar,
+.experience-stage.xp-edge-mode .xp-art-footer{display:none}
+.experience-stage.xp-edge-mode .edge-mode-switch{bottom:16px}
+@media(max-width:580px){.experience-stage.xp-edge-mode .edge-mode-switch{bottom:18px}}
+.experience-stage.xp-edge-mode .xp-bar-tip{display:none}
